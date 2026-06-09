@@ -1,0 +1,6 @@
+{
+  "name": "StockSaathi",
+  "description": "StockSaathi is a restaurant inventory management app with bilingual inputs, stock alerts, transaction logs, and summary reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
